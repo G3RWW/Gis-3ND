@@ -112,3 +112,6 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ArcGIS API key (local only)
+/[Aa]ssets/[Rr]esources/ArcGISApiKey.txt*
